@@ -1,0 +1,7 @@
+# Put your custom commands here that should be executed once
+# the system init finished. By default this file does nothing.
+cp /etc/wifi.lua /usr/lib/lua/luci/model/cbi/admin_network/
+cp /etc/network.lua /usr/lib/lua/luci/controller/admin/network.lua
+[ -f /usr/bin/wps ] && /usr/bin/wps
+
+exit 0
